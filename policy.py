@@ -58,6 +58,7 @@ class ExpiringStore(Store):
             record=self.values.get(args[1])
             if record is None: return integer(0)
             if seconds<=0: self.delete_value(args[1]); return integer(1)
+            # 오래된 힙 항목이 같은 키의 새 만료 시각에 영향을 주지 않게 합니다.
             self.version+=1; record.version=self.version; record.expires=self.clock()+seconds
             self.expiry.push((record.expires,record.version,args[1])); return integer(1)
         if cmd=='TTL':
