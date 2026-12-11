@@ -1,0 +1,23 @@
+test_every_command_cleans_and_arity (test_policy.Policies.test_every_command_cleans_and_arity) ... ok
+test_expiry_and_ceil (test_policy.Policies.test_expiry_and_ceil) ... ok
+test_failed_overwrite_preserves_value_and_ttl (test_policy.Policies.test_failed_overwrite_preserves_value_and_ttl) ... ok
+test_lower_limit_and_unlimited (test_policy.Policies.test_lower_limit_and_unlimited) ... ok
+test_new_oversized_value_does_not_evict (test_policy.Policies.test_new_oversized_value_does_not_evict) ... ok
+test_only_set_get_touch (test_policy.Policies.test_only_set_get_touch) ... ok
+test_overwrite_clears_expiry_and_nonpositive (test_policy.Policies.test_overwrite_clears_expiry_and_nonpositive) ... ok
+test_stale_expiry_update_delete_recreate (test_policy.Policies.test_stale_expiry_update_delete_recreate) ... ok
+test_utf8_and_lru (test_policy.Policies.test_utf8_and_lru) ... ok
+test_quoted_values_and_invalid_quotes (test_store.Commands.test_quoted_values_and_invalid_quotes) ... ok
+test_six_and_error (test_store.Commands.test_six_and_error) ... ok
+test_collision_delete_and_resize (test_store.Structures.test_collision_delete_and_resize) ... ok
+test_forbidden_containers_and_hash (test_store.Structures.test_forbidden_containers_and_hash) ... ok
+test_heap (test_store.Structures.test_heap) ... ok
+test_list_middle_and_move (test_store.Structures.test_list_middle_and_move) ... ok
+test_map_random_against_reference (test_store.Structures.test_map_random_against_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.048s
+
+OK
+
+Exit code: 0

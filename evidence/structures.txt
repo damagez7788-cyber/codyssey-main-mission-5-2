@@ -1,0 +1,6 @@
+middle delete: ['a', 'c'] ['c', 'a']
+move front: ['c', 'a'] ['a', 'c']
+collision keys: ['5', '14'] bucket: 0 values: first second
+remaining: second
+resized buckets: 64 preserved: True
+heap: [(1, 'a'), (2, 'b'), (3, 'c'), (6, 'f'), (8, 'h')]
